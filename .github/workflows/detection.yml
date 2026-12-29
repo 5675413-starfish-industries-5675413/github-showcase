@@ -20,7 +20,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: sudo apt-get update && sudo apt-get install -y libicu-dev cmake pkg-config
-      - uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199
+      - uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e
         with:
           ruby-version: '3.3.13'
           bundler-cache: true
